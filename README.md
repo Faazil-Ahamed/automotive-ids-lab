@@ -111,7 +111,7 @@ The virtual CAN bus (`vcan0`) is initialized using Linux `can`, `can_raw`, and `
 
 | 4-ECU Baseline Simulation & Timestamped `candump -ta` | Rogue Frame Injection (`0x666`) Isolation |
 | :---: | :---: |
-| ![4-ECU Simulator](screenshots/3.jpg) | ![Rogue Frame Isolation](screenshots/4.png) |
+| ![4-ECU Simulator](screenshots/3.png) | ![Rogue Frame Isolation](screenshots/4.png) |
 
 ---
 
@@ -142,7 +142,7 @@ The virtual CAN bus (`vcan0`) is initialized using Linux `can`, `can_raw`, and `
 
 | Live IDS Engine Detections Across All 4 Attack Categories | Ground-Truth (`ground_truth.csv`) vs. IDS Alerts (`ids_alerts.csv`) |
 | :---: | :---: |
-| ![IDS Engine Detections](screenshots/7.jpg) | ![CSV Ground Truth Comparison](screenshots/8.jpg) |
+| ![IDS Engine Detections](screenshots/7.png) | ![CSV Ground Truth Comparison](screenshots/8.png) |
 
 ---
 
@@ -185,11 +185,11 @@ Across cumulative test campaigns (**`141` total alerts triaged**), the investiga
 
 | Wazuh Threat Hunting — Flood & Frequency Events (`100201–100204`) | Wazuh Threat Hunting — Replay & Unauthorized Payload Events |
 | :---: | :---: |
-| ![Wazuh Threat Hunting 1](screenshots/13.jpg) | ![Wazuh Threat Hunting 2](screenshots/14.png) |
+| ![Wazuh Threat Hunting 1](screenshots/13.png) | ![Wazuh Threat Hunting 2](screenshots/14.png) |
 
 | Automated Markdown SOC Incident Investigation Report (`logs/incident_report.md`) |
 | :---: |
-| ![Incident Investigation Report](screenshots/15.jpg) |
+| ![Incident Investigation Report](screenshots/15.png) |
 
 ---
 
