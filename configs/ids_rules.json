@@ -1,0 +1,30 @@
+{
+  "interface": "vcan0",
+  "window_seconds": 1.0,
+  "alert_cooldown_seconds": 2.0,
+  "bus_flood_threshold_fps": 100.0,
+  "frequency_multiplier_threshold": 1.8,
+  "replay_min_interval_ratio": 0.5,
+  "authorized_ecus": {
+    "0x100": {
+      "name": "Engine_ECU",
+      "expected_hz": 10.0,
+      "expected_interval_ms": 100.0
+    },
+    "0x200": {
+      "name": "ABS_ECU",
+      "expected_hz": 20.0,
+      "expected_interval_ms": 50.0
+    },
+    "0x300": {
+      "name": "Transmission_ECU",
+      "expected_hz": 5.0,
+      "expected_interval_ms": 200.0
+    },
+    "0x400": {
+      "name": "Body_Control_ECU",
+      "expected_hz": 2.0,
+      "expected_interval_ms": 500.0
+    }
+  }
+}
